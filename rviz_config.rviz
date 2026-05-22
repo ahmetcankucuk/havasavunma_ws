@@ -1,0 +1,22 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Displays:
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: MarkerArray
+      Topic:
+        Value: /visualization_marker_array
+    - Class: rviz_default_plugins/Axes
+      Enabled: true
+      Name: Axes
+  Global Options:
+    Fixed Frame: map
+    Background Color: 0; 0; 0
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 150
+      Pitch: 0.6
+      Yaw: 0.8

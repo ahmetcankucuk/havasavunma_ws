@@ -1,0 +1,27 @@
+[0.510s] Invoking command in '/home/amet/hava_savunma_ws/src/hava_savunma': PYTHONPATH=/home/amet/hava_savunma_ws/build/hava_savunma/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/amet/hava_savunma_ws/install/hava_savunma/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/hava_savunma build --build-base /home/amet/hava_savunma_ws/build/hava_savunma/build install --record /home/amet/hava_savunma_ws/build/hava_savunma/install.log --single-version-externally-managed install_data
+[0.683s] running egg_info
+[0.697s] writing ../../build/hava_savunma/hava_savunma.egg-info/PKG-INFO
+[0.697s] writing dependency_links to ../../build/hava_savunma/hava_savunma.egg-info/dependency_links.txt
+[0.697s] writing entry points to ../../build/hava_savunma/hava_savunma.egg-info/entry_points.txt
+[0.697s] writing requirements to ../../build/hava_savunma/hava_savunma.egg-info/requires.txt
+[0.698s] writing top-level names to ../../build/hava_savunma/hava_savunma.egg-info/top_level.txt
+[0.719s] reading manifest file '../../build/hava_savunma/hava_savunma.egg-info/SOURCES.txt'
+[0.719s] writing manifest file '../../build/hava_savunma/hava_savunma.egg-info/SOURCES.txt'
+[0.720s] running build
+[0.720s] running build_py
+[0.720s] copying hava_savunma/roket_manager_node.py -> /home/amet/hava_savunma_ws/build/hava_savunma/build/lib/hava_savunma
+[0.720s] running install
+[0.725s] running install_lib
+[0.735s] copying /home/amet/hava_savunma_ws/build/hava_savunma/build/lib/hava_savunma/roket_manager_node.py -> /home/amet/hava_savunma_ws/install/hava_savunma/lib/python3.12/site-packages/hava_savunma
+[0.736s] byte-compiling /home/amet/hava_savunma_ws/install/hava_savunma/lib/python3.12/site-packages/hava_savunma/roket_manager_node.py to roket_manager_node.cpython-312.pyc
+[0.737s] running install_data
+[0.737s] running install_egg_info
+[0.749s] removing '/home/amet/hava_savunma_ws/install/hava_savunma/lib/python3.12/site-packages/hava_savunma-0.0.0-py3.12.egg-info' (and everything under it)
+[0.749s] Copying ../../build/hava_savunma/hava_savunma.egg-info to /home/amet/hava_savunma_ws/install/hava_savunma/lib/python3.12/site-packages/hava_savunma-0.0.0-py3.12.egg-info
+[0.749s] running install_scripts
+[0.825s] Installing hedef_manager_node script to /home/amet/hava_savunma_ws/install/hava_savunma/lib/hava_savunma
+[0.825s] Installing radar_node script to /home/amet/hava_savunma_ws/install/hava_savunma/lib/hava_savunma
+[0.825s] Installing roket_manager_node script to /home/amet/hava_savunma_ws/install/hava_savunma/lib/hava_savunma
+[0.825s] Installing vizualizasyon_node script to /home/amet/hava_savunma_ws/install/hava_savunma/lib/hava_savunma
+[0.825s] writing list of installed files to '/home/amet/hava_savunma_ws/build/hava_savunma/install.log'
+[0.843s] Invoked command in '/home/amet/hava_savunma_ws/src/hava_savunma' returned '0': PYTHONPATH=/home/amet/hava_savunma_ws/build/hava_savunma/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/amet/hava_savunma_ws/install/hava_savunma/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/hava_savunma build --build-base /home/amet/hava_savunma_ws/build/hava_savunma/build install --record /home/amet/hava_savunma_ws/build/hava_savunma/install.log --single-version-externally-managed install_data

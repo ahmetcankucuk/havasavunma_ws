@@ -1,0 +1,5 @@
+[console_scripts]
+hedef_manager_node = hava_savunma.hedef_manager_node:main
+radar_node = hava_savunma.radar_node:main
+roket_manager_node = hava_savunma.roket_manager_node:main
+vizualizasyon_node = hava_savunma.vizualizasyon_node:main
